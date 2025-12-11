@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Pengaturan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="bg-gray-100">
+
+  <nav class="bg-white shadow-md">
+    <div class="container mx-auto max-w-2xl px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="font-bold text-xl text-gray-800">
+          Aplikasi Sinkronisasi
+        </div>
+        <div class="flex items-center space-x-2">
+          <button id="goToSyncBtn" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline text-sm">
+            Halaman Sinkronisasi
+          </button>
+          <button id="logoutBtn" class="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline text-sm">
+            Logout
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mx-auto max-w-2xl p-8">
+    <div class="bg-white p-6 rounded-lg shadow-md">
+      <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-4">⚙️ Pengaturan Aplikasi</h2>
+      
+      <div class="space-y-4">
+        <div>
+          <label for="npsn" class="block text-gray-700 text-sm font-bold mb-2">NPSN</label>
+          <input type="text" id="npsn" placeholder="NPSN Sekolah" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+        </div>
+        <div>
+          <label for="token" class="block text-gray-700 text-sm font-bold mb-2">Token Dapodik</label>
+          <input type="text" id="token" placeholder="Token Web Service Dapodik" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+        </div>
+        <div>
+          <label for="username" class="block text-gray-700 text-sm font-bold mb-2">Username</label>
+          <input type="text" id="username" placeholder="Username Operator" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+        </div>
+        <div>
+          <label for="newPassword" class="block text-gray-700 text-sm font-bold mb-2">Password Baru</label>
+          <input type="password" id="newPassword" placeholder="Kosongkan jika tidak ingin diubah" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+        </div>
+        <div>
+          <label for="confirmPassword" class="block text-gray-700 text-sm font-bold mb-2">Konfirmasi Password Baru</label>
+          <input type="password" id="confirmPassword" placeholder="Ketik ulang password baru" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+        </div>
+        <div>
+          <label for="serverUrl" class="block text-gray-700 text-sm font-bold mb-2">Server URL Sync</label>
+          <input type="text" id="serverUrl" placeholder="https://domain.com" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+        </div>
+      </div>
+      
+      <div class="mt-8 pt-4 border-t">
+        <button id="saveBtn" class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline flex items-center justify-center">
+            <span class="btn-text">Simpan Perubahan</span>
+            <svg class="spinner animate-spin ml-3 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+        </button>
+        <p id="status" class="mt-4 font-bold text-center"></p>
+      </div>
+      
+    </div>
+  </div>
+  <script src="pengaturan.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "name": "dapodik-bridge",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Aplikasi jembatan sinkronisasi data Dapodik.",
+  "dependencies": {
+    "@electron/remote": "^2.1.3",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "electron-store": "^11.0.0"
+  },
+  "build": {
+    "appId": "com.hexanusa.aplikasisinkronisasi",
+    "productName": "Aplikasi Sinkronisasi Dapodik",
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^38.1.2",
+    "electron-builder": "^26.0.12"
+  }
+}
