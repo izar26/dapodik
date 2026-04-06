@@ -1,2 +1,4 @@
 dist
+dist-optimized
+builder-cache
 node_modules
